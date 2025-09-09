@@ -155,34 +155,60 @@
 //   console.log(reject);
 // })
 
-const getnumber = () => {
-  return  new Promise((resolve, reject) => {
-    setTimeout(() => {
-      let random = Math.floor(Math.random() * 5) + 1;
+// const getnumber = () => {
+//   return  new Promise((resolve, reject) => {
+//     setTimeout(() => {
+//       let random = Math.floor(Math.random() * 5) + 1;
 
 
-      if (random > 3) {
-        reject("this number is greter then three")
-      }
-      console.log(random);
-       resolve()
-      },1000)
-  })
+//       if (random > 3) {
+//         reject("this number is greter then three")
+//       }
+//       console.log(random);
+//        resolve()
+//       },1000)
+//   })
 
-};
+// };
 
- async function data() {
-  try {
-    await getnumber()
-    await getnumber()
-    await getnumber()
-    await getnumber()
-    await getnumber()
+//  async function data() {
+//    try {
+//      // when the promise is rejected then not any next functioncall because then
+//     // main thing is the when reject means --- get a error so when get a error  then try block destroy ..
 
-  } catch (error) {
-    console.log(error);
-  }
-   const name = "raju sharm ";
-   console.log(name);
- }
- data()
+//      await getnumber()
+//      await getnumber()
+//      await getnumber()
+//      await getnumber()
+//      await getnumber()
+//    } catch (error) {
+//     console.log(error);
+//   }
+//    const name = "raju sharm ";
+//    console.log(name);
+//  }
+//  data()
+
+// const jsondat = '{"raju":"this is my name ", "age":18}'
+// console.log(JSON.parse(jsondat));
+
+// const data = {
+//   name: "raju",
+//   age:18
+// }
+// /// stringify is used to change the string to json formate ...
+// console.log(JSON.stringify(data));
+
+const url = 'https://uselessfacts.jsph.pl/api/v2/facts/random';
+
+const fetchdata = async() => {
+try {
+    const response = await fetch(url)
+    const data = await response.json();
+    console.log(data.text);
+} catch (error) {
+  console.error(error);
+    }
+}
+
+fetchdata()
