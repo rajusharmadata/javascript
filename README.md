@@ -1,29 +1,33 @@
 # JavaScript Practice
 
-JavaScript learning repository — cheatsheets, revision notes, DOM practice, OOP concepts, mini-projects and a TO-DO app.
+My JavaScript learning repository — lecture-wise practice files, revision
+notes and mini projects. Most files are small standalone examples meant to
+be opened with their folder's `index.html` or run with Node where they only
+use `console.log`.
 
-## 🛠️ Tech Stack
+## Layout
 
-- **Language:** JavaScript
-- **Web:** HTML, CSS, Bootstrap
-- **Topics:** DOM, OOP, mini-projects
+| Folder | Contents |
+|---|---|
+| `basic/`, `part1/` … `part11/` | Topic-wise practice: variables, operators, functions, DOM, event bubbling, call stack, callback hell |
+| `Java Script/` | Lecture series (Lecture 18–26): JS basics, objects, arrays, functions, DOM, BOM, event loop, async, project |
+| `oops/` | Object-oriented JavaScript notes |
+| `miniproject/`, `my-first-mini-project/`, `TO-DO/`, `Java Script/Mini Projects/` | Mini projects (todo app etc.) |
+| `bootstarp/`, `tailwindcss/` | Bootstrap and Tailwind CSS practice (folder name kept as-is) |
+| `email-sender/` | Email-sender experiment |
+| `subharti-university-wifi-clone/` | UI clone practice |
+| `Revision/`, `js/` | Revision snippets |
+| `Dom.md`, `cheetsheet.md`, `jsquestioncheetsheet.md` | Notes and cheat sheets |
 
-## 📁 Project Structure
+## Run an example
 
-```text
-cheetsheet.md / jsquestioncheetsheet.md  # Notes & interview questions
-Dom.md                                   # DOM notes
-miniproject/                             # Mini projects
-TO-DO/                                   # Todo app
-email-sender/                            # Email sender practice
-oops/                                    # OOP concepts
+```bash
+node basic/01-consoleLog.js
 ```
 
-## 🚀 Getting Started
+DOM examples need a browser: open the `index.html` in the same folder.
 
-Open any folder's HTML file in a browser, or run the JS files with Node.js.
-
-## 👤 Author
+## Author
 
 **Raju Sharma** — B.Tech CSE '27, Delhi, India
 
